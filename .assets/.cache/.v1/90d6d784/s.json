@@ -1,1 +1,1 @@
-{"run":"50608215379","url":"","port":"","health":"","restarts":6,"up":102,"ts":1797759370,"status":"crashed","err":"struct.error: unpack requires a buffer of 271 bytes","next":"","next_ts":0}
+{"run":"50608215379","url":"","port":"","health":"","restarts":7,"up":111,"ts":1797759379,"status":"crashed","err":"struct.error: unpack requires a buffer of 271 bytes","next":"","next_ts":0}
